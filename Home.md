@@ -19,5 +19,7 @@ Functionality works well. The next step was planning a possible live video feed 
 
 ## Sprint 3 Updates
 - Integrated project into Buildroot for a custom Raspberry Pi image successfully.
+  Buildroot was used to generate a custom Raspberry Pi Linux image with our application included. The application exists in the Buildroot target filesystem and is part of the final rootfs image, proving successful integration
 - Improved OLED scrolling for longer translations.
 - Added more language selections.
+
