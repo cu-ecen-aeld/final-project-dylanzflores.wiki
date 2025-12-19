@@ -17,8 +17,7 @@ Functionality works well. The next step was planning a possible live video feed 
 - Selecting languages interactively using a rotary encoder knob wired through GPIO pins.
 - Project diagram (Translation_Diagram.pdf) updated to add the rotary encoder used for interacting the language selections on the device.
 
-## Next Steps (Sprint 3)
-- Integrate project into Buildroot for a custom Raspberry Pi image.
-- Improve OLED scrolling for longer translations.
-- Consider live video feed translation using Tesseract.
-- Add more language selections.
+## Sprint 3 Updates
+- Integrated project into Buildroot for a custom Raspberry Pi image successfully.
+- Improved OLED scrolling for longer translations.
+- Added more language selections.
