@@ -23,3 +23,4 @@ Functionality works well. The next step was planning a possible live video feed 
 - Improved OLED scrolling for longer translations.
 - Added more language selections.
 
+Demo Video: https://www.youtube.com/watch?v=4uYdBXAYmuM
