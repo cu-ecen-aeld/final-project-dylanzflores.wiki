@@ -1,6 +1,37 @@
 # Welcome to the final-project-dylanzflores wiki! 
 Translator OLED Project:
 
+## Target Build System
+This project uses Buildroot to generate a custom Linux image for the Raspberry Pi. 
+Buildroot is used to cross-compile the Linux kernel, root filesystem, and required 
+packages including Python and GPIO libraries.
+
+## Hardware Platform
+- Raspberry Pi (ARM64)
+- USB Camera for text capture
+- 1.51-inch OLED display
+- Rotary encoder for language selection
+- Network connection for cloud API access
+
+## Open Source Projects Used
+- Buildroot: https://buildroot.org/
+- Linux Kernel: https://www.kernel.org/
+- BusyBox: https://busybox.net/
+- Waveshare OLED Python Library: https://github.com/waveshare
+- Google Cloud Vision API: https://cloud.google.com/vision
+- Google Cloud Translate API: https://cloud.google.com/translate
+
+## Previously Discussed Course Content
+This project builds on previous course material including:
+- Buildroot configuration and package integration
+- Linux networking concepts for cloud API communication
+- Cross-compilation of Python applications
+- Startup scripts and system initialization
+
+## Shared Material
+No code or material from previous coursework or prior semesters was reused in this project.
+All work was developed specifically for this course.
+
 ## Sprint 1 Updates
 For Sprint 1, this project was implemented individually.  
 I accomplished:
